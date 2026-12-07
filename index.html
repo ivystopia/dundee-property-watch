@@ -10,8 +10,8 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <script src="assets/theme.js?v=870e5515ad174629"></script>
     <link rel="stylesheet" href="assets/pico.jade.min.css?v=dc3885c4785f04e3">
-    <link rel="stylesheet" href="assets/report.css?v=2d007662c89636e9">
-    <script defer src="assets/archive.js?v=9dd3be0c944e0953"></script>
+    <link rel="stylesheet" href="assets/report.css?v=3345a137fa792899">
+    <script defer src="assets/archive.js?v=5d6c3ae26e8c4521"></script>
   </head>
   <body>
     <a class="skip-link" href="#properties">Skip to properties</a>
@@ -33,14 +33,14 @@
       <div class="archive-tools">
         <div class="archive-title">
           <h2>Archive</h2>
-          <p>266 homes · 280 entries</p>
+          <p><strong class="archive-current-count">139 currently for sale</strong> · 266 tracked homes · 280 archive entries</p>
         </div>
         <nav class="pagination" aria-label="Property pages">
           <span>Page 1 of 14</span>
           <a href="page-2.html" rel="next">Older →</a>
         </nav>
         <p class="archive-note">Availability last reviewed <time datetime="2026-12-07">7 December 2026</time>. Muted cards show confirmed off-market listings; prices reflect the report date.</p>
-        <div id="archive-filters" class="archive-filters" data-page="1" data-pages="14" data-total="280" data-version="224774d76b5bd66c" hidden>
+        <div id="archive-filters" class="archive-filters" data-page="1" data-pages="14" data-total="280" data-version="0743aeb489335294" hidden>
           <details class="filter-panel">
             <summary>Filter archive <span class="filter-active-count" hidden></span></summary>
             <form class="filter-fields" aria-label="Filter archive" aria-controls="properties">
@@ -124,6 +124,10 @@
                 </select>
               </label>
               <div class="filter-actions">
+                <label class="filter-switch">
+                  <input name="listed" type="checkbox" role="switch">
+                  <span>Currently listed only</span>
+                </label>
                 <button class="filter-reset" type="reset">Reset filters</button>
               </div>
             </form>
@@ -145,7 +149,7 @@
             <span data-day-count>1 entry</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="stobswell" data-beds="2" data-price="83000" data-change="reduced">
+            <article class="property-card has-photo" data-area="stobswell" data-beds="2" data-price="83000" data-change="reduced" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>1C Arklay Place, Dundee</h3>
@@ -197,7 +201,7 @@
             <span data-day-count>4 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="135000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="135000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>South Tay Street, Dundee</h3>
@@ -239,7 +243,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="ninewells" data-beds="2" data-price="110000" data-change="">
+            <article class="property-card has-photo" data-area="ninewells" data-beds="2" data-price="110000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Cleghorn Street, Dundee</h3>
@@ -281,7 +285,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="hilltown" data-beds="2" data-price="39000" data-change="">
+            <article class="property-card has-photo" data-area="hilltown" data-beds="2" data-price="39000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>1/R, 51 North Street, Dundee</h3>
@@ -325,7 +329,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="135000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="135000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Tay Square, Dundee</h3>
@@ -375,7 +379,7 @@
             <span data-day-count>2 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="3" data-price="132995" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="3" data-price="132995" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>26 Granton Place, Dundee</h3>
@@ -419,7 +423,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="3" data-price="269000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="3" data-price="269000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>16 Robson Street, Dundee</h3>
@@ -469,7 +473,7 @@
             <span data-day-count>10 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="whitfield" data-beds="3" data-price="269900" data-change="">
+            <article class="property-card has-photo" data-area="whitfield" data-beds="3" data-price="269900" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Plot 22, Tranent Grove, Dundee</h3>
@@ -513,7 +517,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="broughty ferry" data-beds="3" data-price="240000" data-change="">
+            <article class="property-card has-photo" data-area="broughty ferry" data-beds="3" data-price="240000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>9 Claypotts Castle Gardens, Broughty Ferry</h3>
@@ -554,7 +558,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="dundee" data-beds="3" data-price="170000" data-change="">
+            <article class="property-card has-photo" data-area="dundee" data-beds="3" data-price="170000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>16 Lennox Gardens, Dundee</h3>
@@ -596,7 +600,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="dundee" data-beds="2" data-price="110000" data-change="">
+            <article class="property-card has-photo" data-area="dundee" data-beds="2" data-price="110000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>5C Barnes Avenue, Dundee</h3>
@@ -637,7 +641,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="menzieshill" data-beds="2" data-price="80000" data-change="">
+            <article class="property-card has-photo" data-area="menzieshill" data-beds="2" data-price="80000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>96 Tweed Crescent, Dundee</h3>
@@ -678,7 +682,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="79995" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="79995" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Byron Crescent, Dundee</h3>
@@ -720,7 +724,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="dundee city centre" data-beds="3" data-price="68000" data-change="reduced">
+            <article class="property-card has-photo" data-area="dundee city centre" data-beds="3" data-price="68000" data-change="reduced" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Flat 4/1, 3 Seagate, Dundee</h3>
@@ -766,7 +770,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="hilltown / law" data-beds="2" data-price="82500" data-change="reduced">
+            <article class="property-card has-photo" data-area="hilltown / law" data-beds="2" data-price="82500" data-change="reduced" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>12 Kinghorne Place, Dundee</h3>
@@ -809,7 +813,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="dundee" data-beds="3" data-price="175000" data-change="">
+            <article class="property-card has-photo" data-area="dundee" data-beds="3" data-price="175000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>122 Hill Street, Dundee</h3>
@@ -850,7 +854,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="85000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="85000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>8 Park Avenue, Dundee</h3>
@@ -898,7 +902,7 @@
             <span data-day-count>2 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="85000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="85000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Dens Road, Dundee</h3>
@@ -940,7 +944,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="roseangle" data-beds="2" data-price="150000" data-change="">
+            <article class="property-card has-photo" data-area="roseangle" data-beds="2" data-price="150000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Flat G/L, 5 Bellefield Avenue, Dundee</h3>
@@ -989,7 +993,7 @@
             <span data-day-count>1 of 3 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="broughty ferry" data-beds="3" data-price="250000" data-change="reduced">
+            <article class="property-card has-photo" data-area="broughty ferry" data-beds="3" data-price="250000" data-change="reduced" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>22 Beaumont Crescent, Broughty Ferry</h3>

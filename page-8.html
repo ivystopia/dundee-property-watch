@@ -10,8 +10,8 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <script src="assets/theme.js?v=870e5515ad174629"></script>
     <link rel="stylesheet" href="assets/pico.jade.min.css?v=dc3885c4785f04e3">
-    <link rel="stylesheet" href="assets/report.css?v=2d007662c89636e9">
-    <script defer src="assets/archive.js?v=9dd3be0c944e0953"></script>
+    <link rel="stylesheet" href="assets/report.css?v=3345a137fa792899">
+    <script defer src="assets/archive.js?v=5d6c3ae26e8c4521"></script>
   </head>
   <body>
     <a class="skip-link" href="#properties">Skip to properties</a>
@@ -33,7 +33,7 @@
       <div class="archive-tools">
         <div class="archive-title">
           <h2>Archive</h2>
-          <p>266 homes · 280 entries</p>
+          <p><strong class="archive-current-count">139 currently for sale</strong> · 266 tracked homes · 280 archive entries</p>
         </div>
         <nav class="pagination" aria-label="Property pages">
           <a href="page-7.html" rel="prev">← Newer</a>
@@ -41,7 +41,7 @@
           <a href="page-9.html" rel="next">Older →</a>
         </nav>
         <p class="archive-note">Availability last reviewed <time datetime="2026-12-07">7 December 2026</time>. Muted cards show confirmed off-market listings; prices reflect the report date.</p>
-        <div id="archive-filters" class="archive-filters" data-page="8" data-pages="14" data-total="280" data-version="224774d76b5bd66c" hidden>
+        <div id="archive-filters" class="archive-filters" data-page="8" data-pages="14" data-total="280" data-version="0743aeb489335294" hidden>
           <details class="filter-panel">
             <summary>Filter archive <span class="filter-active-count" hidden></span></summary>
             <form class="filter-fields" aria-label="Filter archive" aria-controls="properties">
@@ -125,6 +125,10 @@
                 </select>
               </label>
               <div class="filter-actions">
+                <label class="filter-switch">
+                  <input name="listed" type="checkbox" role="switch">
+                  <span>Currently listed only</span>
+                </label>
                 <button class="filter-reset" type="reset">Reset filters</button>
               </div>
             </form>
@@ -142,7 +146,7 @@
             <span data-day-count>4 of 5 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="195000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="195000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>84a Hawick Drive, Dundee</h3>
@@ -184,7 +188,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo is-unavailable" data-area="st mary’s" data-beds="3" data-price="165000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="st mary’s" data-beds="3" data-price="165000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>15 St. Kilda Terrace, Dundee</h3>
@@ -227,7 +231,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="149995" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="149995" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>8 Weavers Loan, Dons Road, Dundee</h3>
@@ -269,7 +273,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo is-unavailable" data-area="lochee" data-beds="3" data-price="90000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="lochee" data-beds="3" data-price="90000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>127 Liff Road, Dundee</h3>
@@ -320,7 +324,7 @@
             <span data-day-count>3 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo is-unavailable" data-area="neighbourhood unconfirmed" data-beds="2" data-price="180000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="neighbourhood unconfirmed" data-beds="2" data-price="180000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>14 Dunbar Terrace, Dundee</h3>
@@ -362,7 +366,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo is-unavailable" data-area="craigiebank" data-beds="3" data-price="210000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="craigiebank" data-beds="3" data-price="210000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>21 East Haddon Road, Dundee</h3>
@@ -406,7 +410,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="clepington" data-beds="2" data-price="84000" data-change="">
+            <article class="property-card has-photo" data-area="clepington" data-beds="2" data-price="84000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>6F Arklay Terrace, Dundee</h3>
@@ -456,7 +460,7 @@
             <span data-day-count>3 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo is-unavailable" data-area="menzieshill" data-beds="2" data-price="110000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="menzieshill" data-beds="2" data-price="110000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>193 Dochart Terrace, Dundee</h3>
@@ -502,7 +506,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="170000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="170000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>35 Kemback Street, Dundee</h3>
@@ -544,7 +548,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="dryburgh" data-beds="3" data-price="165000" data-change="">
+            <article class="property-card has-photo" data-area="dryburgh" data-beds="3" data-price="165000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>45 Linton Road, Dundee</h3>
@@ -593,7 +597,7 @@
             <span data-day-count>3 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="125000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="125000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Flat D, 2 Weavers Yard, Dundee</h3>
@@ -637,7 +641,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="hilltown" data-beds="2" data-price="85000" data-change="">
+            <article class="property-card has-photo" data-area="hilltown" data-beds="2" data-price="85000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>7 Kinghorne Court, Dundee</h3>
@@ -680,7 +684,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="west end" data-beds="3" data-price="215000" data-change="">
+            <article class="property-card has-photo" data-area="west end" data-beds="3" data-price="215000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>1/R 13 Blackness Avenue, Dundee</h3>
@@ -730,7 +734,7 @@
             <span data-day-count>7 entries</span>
           </div>
           <div data-cards>
-            <article class="property-card has-photo" data-area="lochee" data-beds="2" data-price="55000" data-change="">
+            <article class="property-card has-photo" data-area="lochee" data-beds="2" data-price="55000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>2B Balgay Street, Dundee</h3>
@@ -776,7 +780,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="city centre" data-beds="2" data-price="220000" data-change="">
+            <article class="property-card has-photo" data-area="city centre" data-beds="2" data-price="220000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>21T Marine Parade Walk, Dundee</h3>
@@ -818,7 +822,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="3" data-price="210000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="3" data-price="210000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>41 Lilybank Mews, Dundee</h3>
@@ -859,7 +863,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="dykes of gray" data-beds="2" data-price="180000" data-change="">
+            <article class="property-card has-photo" data-area="dykes of gray" data-beds="2" data-price="180000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>29 Grayhaugh Wynd, Dundee</h3>
@@ -901,7 +905,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo is-unavailable" data-area="west end" data-beds="2" data-price="170000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="west end" data-beds="2" data-price="170000" data-change="" data-listed="false">
               <div class="card-heading">
                 <div class="identity">
                   <h3>19A Osborne Place, Dundee</h3>
@@ -943,7 +947,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="120000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="120000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>24 Chirnside Place, Dundee</h3>
@@ -984,7 +988,7 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="115000" data-change="">
+            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="115000" data-change="" data-listed="true">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Flat B, 63 Constitution Road, Dundee</h3>

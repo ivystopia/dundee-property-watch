@@ -7,7 +7,7 @@
   if (!properties || !version || !/^[0-9a-f]{16}$/.test(version)) return;
 
   const form = filters.querySelector("form");
-  const { area, beds, price, change } = form.elements;
+  const { area, beds, price, change, listed } = form.elements;
   const panel = filters.querySelector("details");
   const activeCount = filters.querySelector(".filter-active-count");
   const status = filters.querySelector(".filter-status");
@@ -107,7 +107,8 @@
       const matches = cards.filter(({ dataset: d }) =>
         (!area.value || area.value === d.area) && (!beds.value || beds.value === d.beds) &&
         (!price.value || Number(d.price) <= price.valueAsNumber) &&
-        (!change.value || (change.value === "changed" ? d.change : change.value === d.change)));
+        (!change.value || (change.value === "changed" ? d.change : change.value === d.change)) &&
+        (!listed.checked || d.listed === "true"));
       if (!matches.length) continue;
       const section = shell.cloneNode(true);
       section.querySelector("[data-cards]").append(...matches.map(card => card.cloneNode(true)));
@@ -128,9 +129,9 @@
 
   async function apply() {
     const current = ++revision;
-    const active = [area.value, beds.value, price.value || !price.validity.valid, change.value].filter(Boolean).length;
+    const active = [area.value, beds.value, price.value || !price.validity.valid, change.value, listed.checked].filter(Boolean).length;
     activeCount.hidden = !active;
-    activeCount.textContent = active ? `${active} active` : "";
+    activeCount.textContent = active ? `(${active} ${active === 1 ? "filter" : "filters"} on)` : "";
     retry.hidden = true;
     properties.removeAttribute("aria-busy");
     if (price.validity.valid) {
@@ -152,8 +153,8 @@
       const days = await loadArchive();
       if (current !== revision) return;
       const count = showMatches(days);
-      status.textContent = count ? `Showing ${count} of ${entries(total)}.` :
-        "No entries match your filters. Change or reset the filters to see more entries.";
+      status.textContent = !count ? "No entries match your filters. Change or reset the filters to see more entries." :
+        listed.checked ? `Showing ${entries(count)} for currently listed homes.` : `Showing ${count} of ${entries(total)}.`;
     } catch (error) {
       if (current !== revision) return;
       showOriginal();

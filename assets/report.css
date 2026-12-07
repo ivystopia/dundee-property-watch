@@ -74,6 +74,7 @@ h1 { font-size: clamp(2rem, 4.5vw, 3.15rem); line-height: 1.05; letter-spacing: 
 .archive-title { flex-wrap: wrap; gap: 3px 12px; }
 .archive-title h2 { margin: 0; font-size: 1.16rem; line-height: 1.35; }
 .archive-title p, .pagination span, .day-heading span { color: var(--pico-muted-color); font-size: .87rem; }
+.archive-current-count { color: var(--price); white-space: nowrap; }
 nav.pagination { justify-content: center; gap: 6px 12px; margin: 0; flex-wrap: wrap; }
 .pagination a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 4px 12px; text-decoration: none; }
 .pagination a:hover, .theme-toggle:hover, .filter-actions button:hover, .filter-feedback button:hover { background: var(--tint); }
@@ -83,11 +84,15 @@ nav.pagination { justify-content: center; gap: 6px 12px; margin: 0; flex-wrap: w
 .filter-panel summary, .site-footer summary { padding: 11px 14px; min-height: 44px; font-size: .93rem; font-weight: 650; color: var(--pico-primary); }
 .filter-panel[open] > summary { margin: 0; }
 .filter-active-count { color: var(--pico-muted-color); }
-.filter-fields { margin: 0; padding: 0 14px 14px; display: grid; grid-template-columns: minmax(145px, 1.6fr) minmax(152px, .75fr) minmax(135px, 1fr) minmax(155px, 1.15fr) auto; align-items: end; gap: 8px 12px; }
+.filter-fields { margin: 0; padding: 0 14px 14px; display: grid; grid-template-columns: minmax(145px, 1.6fr) minmax(152px, .75fr) minmax(135px, 1fr) minmax(155px, 1.15fr); align-items: end; gap: 8px 12px; }
 .filter-field { min-width: 0; margin: 0; }
 .filter-label { display: block; color: var(--pico-muted-color); margin: 0 0 4px; font-size: .82rem; font-weight: 600; }
 .filter-field select, .filter-field input { margin: 0; width: 100%; min-width: 0; min-height: 44px; height: 44px; padding: 6px 10px; font-size: .94rem; }
 .filter-field select { padding-right: 30px; }
+.filter-actions { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; }
+.filter-switch { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: 0; font-size: .9rem; cursor: pointer; }
+.filter-switch input { flex: none; margin: 0; }
+.filter-switch input:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .filter-actions button, .filter-feedback button { padding: 8px 12px; min-height: 44px; width: auto; }
 .filter-feedback { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 .filter-status { margin: 0; color: var(--pico-color); font-size: .94rem; }
