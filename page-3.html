@@ -10,7 +10,7 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <script src="assets/theme.js?v=870e5515ad174629"></script>
     <link rel="stylesheet" href="assets/pico.jade.min.css?v=dc3885c4785f04e3">
-    <link rel="stylesheet" href="assets/report.css?v=8f64a7f69e3fd281">
+    <link rel="stylesheet" href="assets/report.css?v=2d007662c89636e9">
     <script defer src="assets/archive.js?v=9dd3be0c944e0953"></script>
   </head>
   <body>
@@ -40,8 +40,8 @@
           <span>Page 3 of 14</span>
           <a href="page-4.html" rel="next">Older →</a>
         </nav>
-        <p class="archive-note">Prices and availability reflect the report date.</p>
-        <div id="archive-filters" class="archive-filters" data-page="3" data-pages="14" data-total="280" data-version="8049e94a796b998e" hidden>
+        <p class="archive-note">Availability last reviewed <time datetime="2026-12-07">7 December 2026</time>. Muted cards show confirmed off-market listings; prices reflect the report date.</p>
+        <div id="archive-filters" class="archive-filters" data-page="3" data-pages="14" data-total="280" data-version="224774d76b5bd66c" hidden>
           <details class="filter-panel">
             <summary>Filter archive <span class="filter-active-count" hidden></span></summary>
             <form class="filter-fields" aria-label="Filter archive" aria-controls="properties">
@@ -467,10 +467,11 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="neighbourhood unconfirmed" data-beds="2" data-price="150000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="neighbourhood unconfirmed" data-beds="2" data-price="150000" data-change="">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Campbell Street, Dundee</h3>
+                  <p class="listing-status">Under offer</p>
                   <div class="property-summary">
                     <span class="property-type type-terrace"><svg viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g transform="translate(0 6) scale(.5)"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></g><g transform="translate(9 6) scale(.5)"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></g><g transform="translate(18 6) scale(.5)"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></g></svg><span>Mid-terraced house</span></span>
                     <span>2 bedrooms</span>
@@ -509,10 +510,11 @@
                 </nav>
               </div>
             </article>
-            <article class="property-card has-photo" data-area="fintry" data-beds="3" data-price="145000" data-change="">
+            <article class="property-card has-photo is-unavailable" data-area="fintry" data-beds="3" data-price="145000" data-change="">
               <div class="card-heading">
                 <div class="identity">
                   <h3>Fintry Drive, Dundee</h3>
+                  <p class="listing-status">Under offer</p>
                   <div class="property-summary">
                     <span class="property-type type-terrace"><svg viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g transform="translate(0 6) scale(.5)"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></g><g transform="translate(9 6) scale(.5)"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></g><g transform="translate(18 6) scale(.5)"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></g></svg><span>End-terraced house</span></span>
                     <span>3 bedrooms</span>
@@ -1032,7 +1034,7 @@
       <footer class="site-footer">
         <details>
           <summary>About this archive and its map data</summary>
-          <p>Each entry records the price and availability on the day it was reported. An older entry for the same home stays in the archive after a price change. Check the listing for current availability.</p>
+          <p>Prices and report dates are historical. Muted cards show homes confirmed off the market at their last successful check. If availability could not be verified, the card says so. Older entries stay here after a sale, removal or price change.</p>
           <p>“Listed” is the date supplied by the listing. “First seen” is the date the watch found the home when the original listing date was unavailable.</p>
           <p>Neighbourhood names come from listing descriptions or local geographic evidence. A statistical area or postcode locality gives wider context when a neighbourhood is unconfirmed. Walking times and distances follow mapped pedestrian routes from Tip Top at a typical pace. Listing map pins, street positions and postcode centres are approximate.</p>
           <p>Walking routes use <a href="https://valhalla.github.io/valhalla/">Valhalla</a>. Postcode routes use the <a href="https://download.geofabrik.de/europe/united-kingdom/scotland/index.html">Geofabrik Scotland extract</a> of OpenStreetMap and <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen/Tilezen terrain data</a>. Area and postcode references include <a href="https://www.data.gov.uk/dataset/f11c9e6e-88ea-4a65-ba66-2ecb89cde175/intermediate-zone-boundaries-2022">Scottish Government boundaries</a>, <a href="https://www.opendata.nhs.scot/dataset/geography-codes-and-labels">Public Health Scotland geography names</a>, <a href="https://www.dundeecity.gov.uk/housingprospects">Dundee City Council Street Finder</a>, <a href="https://checkmypostcode.uk/">Check My Postcode</a> and <a href="https://osdatahub.os.uk/downloads/open/OpenNames">OS Open Names</a>.</p>
